@@ -70,7 +70,7 @@ reports/      Scientific report
 ## Team
 
 - Youssouf Moussa
-- Abdourrahmane Mahamat Ali
+- Abdourahaman Mahamat Ali
 
 ## Status
 
