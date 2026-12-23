@@ -1,0 +1,19 @@
+# Core data manipulation
+numpy
+pandas
+scipy
+
+# Machine learning and boosting models
+scikit-learn
+xgboost
+lightgbm
+
+# Hyperparameter optimization (optional but useful)
+optuna
+
+# Visualization
+matplotlib
+seaborn
+
+# Jupyter Notebook support
+ipykernel
