@@ -17,3 +17,4 @@ seaborn
 
 # Jupyter Notebook support
 ipykernel
+openpyxl
