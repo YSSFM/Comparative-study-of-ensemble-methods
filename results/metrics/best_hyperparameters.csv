@@ -1,0 +1,43 @@
+Model,Method,Best CV Accuracy,Best Parameters
+Gradient Boosting,GridSearchCV,0.8606781032681828,"{
+  ""classifier__learning_rate"": 0.1,
+  ""classifier__max_depth"": 4,
+  ""classifier__min_samples_leaf"": 1,
+  ""classifier__min_samples_split"": 2,
+  ""classifier__n_estimators"": 250
+}"
+XGBoost,GridSearchCV,0.860341466933918,"{
+  ""classifier__colsample_bytree"": 1.0,
+  ""classifier__learning_rate"": 0.1,
+  ""classifier__max_depth"": 7,
+  ""classifier__n_estimators"": 175,
+  ""classifier__subsample"": 1.0
+}"
+LightGBM,GridSearchCV,0.8616857538088023,"{
+  ""classifier__learning_rate"": 0.1,
+  ""classifier__max_depth"": -1,
+  ""classifier__min_child_samples"": 10,
+  ""classifier__n_estimators"": 100,
+  ""classifier__num_leaves"": 40
+}"
+Gradient Boosting,RandomizedSearchCV,0.8606781032681828,"{
+  ""classifier__n_estimators"": 250,
+  ""classifier__min_samples_split"": 2,
+  ""classifier__min_samples_leaf"": 1,
+  ""classifier__max_depth"": 4,
+  ""classifier__learning_rate"": 0.1
+}"
+XGBoost,RandomizedSearchCV,0.8595582824395155,"{
+  ""classifier__subsample"": 0.8,
+  ""classifier__n_estimators"": 250,
+  ""classifier__max_depth"": 5,
+  ""classifier__learning_rate"": 0.1,
+  ""classifier__colsample_bytree"": 0.8
+}"
+LightGBM,RandomizedSearchCV,0.8603420942845222,"{
+  ""classifier__num_leaves"": 31,
+  ""classifier__n_estimators"": 175,
+  ""classifier__min_child_samples"": 10,
+  ""classifier__max_depth"": -1,
+  ""classifier__learning_rate"": 0.03
+}"
